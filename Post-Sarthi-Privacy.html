@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Post Sarthi Privacy Policy</title>
+<style>
+:root{--bg:#F7F4FC;--card:#FFFFFF;--line:#E1D9EF;--ink:#17121F;--mute:#5C5469;--link:#5B2BC4}
+@media (prefers-color-scheme:dark){:root{--bg:#07060B;--card:#120F1B;--line:#2C2542;--ink:#F7F3FF;--mute:#B5ADC6;--link:#C4A6FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+header,main{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding-top:28px}
+.app{margin:0;font-weight:700;font-size:18px}
+h1{margin:14px 0 6px;font-size:clamp(28px,6.4vw,38px);line-height:1.2}
+header p:last-child{margin:0 0 20px;color:var(--mute)}
+main{padding-bottom:48px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,24px);margin-bottom:14px}
+h2{margin:0 0 10px;font-size:21px;line-height:1.3}
+h3{margin:18px 0 4px;font-size:17px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:6px}
+section>:last-child{margin-bottom:0}
+a{color:var(--link)}
+</style>
+</head>
+<body>
+<header>
+  <p class="app">Post Sarthi</p>
+  <h1>Privacy policy</h1>
+  <p>Effective 27 December 2026. This policy covers the Post Sarthi Android app, version 1.2.1 (com.zivyon.postsarthi).</p>
+</header>
+<main>
+  <section>
+    <h2>In short</h2>
+    <ul>
+      <li>Post Sarthi has no user accounts and no server of its own. Your posts are saved on your device.</li>
+      <li>To write posts, the app sends what you typed to the AI service that you connect.</li>
+      <li>Your video file and its sound are never uploaded. Six still pictures go to Google Gemini only if you turn that on.</li>
+      <li>This version shows no ads and sells nothing. It does contain Google software that sends some technical data to Google.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What is saved on your device</h2>
+    <p>The app saves these in its own private storage: your topics and options, the posts, your history and favourites, settings, channel name, an unfinished draft, the results of AI connection tests, up to 50 reports you made about AI answers, and your AI keys.</p>
+    <p><strong>AI keys.</strong> The app encrypts your saved AI keys (AES-256) with a key held in the Android Keystore. If encryption does not work on a device, the keys are saved in the app's private storage without this encryption. If you log in to Puter, Puter's own code handles that login; Post Sarthi does not encrypt it.</p>
+    <p><strong>Phone backup.</strong> Android cloud backup is turned off for the app. The app also tells Android to leave its data out when you move to a new device.</p>
+    <p><strong>How long.</strong> The history holds 40 posts. When it is full, the oldest posts that are not favourites are removed. Everything else stays until you delete it.</p>
+  </section>
+
+  <section>
+    <h2>What goes to your AI service</h2>
+    <p>When you create posts, or write one again, the app sends the following to the AI service you connected:</p>
+    <ul>
+      <li>the topic, keyword, audience, niche and call to action you typed</li>
+      <li>the language, tone and video length you chose, and the names and rules of the platforms</li>
+      <li>today's date</li>
+      <li>notes about your video, if you used the picture option described below</li>
+      <li>your key or login for that service</li>
+    </ul>
+    <p>When you save or test a key, or ask for a list of models, the app also contacts that service with your key. A test sends only a short fixed message, not your posts.</p>
+    <p>The services you can connect are Puter, Google Gemini, Groq, OpenRouter, Mistral, OpenAI, Anthropic (Claude) and DeepSeek. The app sends your text only to services you connected. If you connect more than one, it asks once whether the next one may be used when the first one fails. You can change this in the AI hub.</p>
+    <p>Like any website, each service you contact can see your IP address and your browser details, which include the device model, the Android version and the app's name and version. If you use Puter, the app loads Puter's code from js.puter.com, and your text goes to Puter, which runs the AI model you chose.</p>
+    <p>These connections are encrypted (HTTPS). Each service handles your data under its own privacy policy. Check there how long it keeps your text and whether it uses it for training.</p>
+  </section>
+
+  <section>
+    <h2>Videos and pictures</h2>
+    <p>If you choose a video, the app reads it on your device to show a preview picture and its length. The preview picture is not uploaded and is not saved in your history.</p>
+    <p>If you turn on "AI ko video ke 6 photo dikhao", the app takes six still pictures from the video, makes them smaller (at most 640 pixels on the longer side) and sends them to Google Gemini with your Gemini key. This option is off for every new video.</p>
+    <p>Gemini answers with short written notes about what the pictures show. These notes are then sent to the AI service that writes your posts, <strong>which may be a different service than Gemini</strong>. The notes are saved with the post in your history. The six pictures are not.</p>
+  </section>
+
+  <section>
+    <h2>Google software in the app</h2>
+    <h3>Google Play Billing</h3>
+    <p>This version sells nothing. The Google Play Billing library in it still sends technical data to Google when the app is used: device maker and model, Android version and build, app name and version, language, country, time zone, network type and mobile network code. We found none of your posts, topics or AI keys in this data.</p>
+    <h3>Google ads library</h3>
+    <p>This version contains the Google Mobile Ads library (AdMob), but ads are turned off: the app does not start it and does not ask for ads. Because of this library, the app has the Android permission for the advertising ID.</p>
+    <h3>Android WebView</h3>
+    <p>The app's screens run in Android System WebView, a part of Android made by Google. Its Safe Browsing feature can check web addresses with Google. If you share usage and diagnostics data with Google in your device settings, WebView may also send usage statistics and crash reports.</p>
+  </section>
+
+  <section>
+    <h2>If a later version has ads or sells Remove Ads</h2>
+    <p>The app already contains code for this. It works as follows when it is turned on:</p>
+    <ul>
+      <li><strong>Ads.</strong> Google AdMob collects your IP address, from which a general location can be estimated, your use of the app and the ads, diagnostic data, and device or account identifiers such as the advertising ID and the app set ID. It uses them for advertising, analytics and fraud prevention. The app does not pass your posts, topics, videos or AI keys to AdMob.</li>
+      <li><strong>Consent.</strong> The app uses Google's consent form where Google requires it, before ads are requested. You can then change your choice in Settings.</li>
+      <li><strong>Purchase.</strong> Google Play handles the payment. The app receives a signed purchase record and keeps it on your device to check that the purchase is genuine. It does not receive your card details.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>When you share, report or translate</h2>
+    <ul>
+      <li><strong>Copy and share.</strong> Copied text goes to your device's clipboard. Shared text goes to the app you pick.</li>
+      <li><strong>Reporting an AI answer.</strong> The app opens your email app with a message to diehardbm12@gmail.com. It contains the reason, your note, the platform, the topic and up to 1,500 characters of the AI text. It is sent only if you send it, and your email address is then visible to us. A copy of the report is saved on your device.</li>
+      <li><strong>Guide in other languages.</strong> If you pick a guide language other than Hinglish, Hindi or English, Google Translate opens with the guide's text. Your own posts and topics are not included.</li>
+      <li><strong>Links to AI services</strong> open their websites, which have their own privacy policies.</li>
+    </ul>
+    <p>The app's fonts are inside the app. It does not load them from Google Fonts.</p>
+  </section>
+
+  <section>
+    <h2>Backup file</h2>
+    <p>You can save a backup of your posts. You choose where the file goes, for example your device or a cloud drive. It is a plain text file that is not encrypted. It contains your saved posts with their topics, options and any video notes. It does not contain AI keys, videos or pictures.</p>
+  </section>
+
+  <section>
+    <h2>Deleting your data</h2>
+    <ul>
+      <li>Delete a single post in History, or the whole history in Settings.</li>
+      <li>Remove an AI key, or log out of Puter, in the AI hub.</li>
+      <li>"App ka saara data mitayein" in Settings deletes your posts, AI keys, reports and settings. It does not delete cookies from login pages you opened in the app, or small technical files kept by the Google software.</li>
+      <li>To remove everything the app keeps, clear its storage in Android settings or uninstall it.</li>
+      <li>Backup files and shared texts are outside the app. Delete them where you saved or sent them.</li>
+      <li>We cannot delete what an AI service holds. Use your account with that service.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>Post Sarthi is a tool for writing social media posts. It does not ask for your age.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:diehardbm12@gmail.com">diehardbm12@gmail.com</a></p>
+    <p>This web page uses no cookies, scripts or outside files. If you read it on GitHub Pages, GitHub logs your IP address for security.</p>
+  </section>
+</main>
+</body>
+</html>
